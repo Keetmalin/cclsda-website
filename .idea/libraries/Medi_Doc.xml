@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="Medi Doc">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Medi Doc.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
